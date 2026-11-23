@@ -2,19 +2,19 @@
   "series": "T10Y3M",
   "horizons": {
     "0": {
-      "const": -1.653468865229911,
-      "spread_coef": 0.17297741873414318,
-      "spread_pvalue": 0.011132788939374545,
-      "pseudo_r2": 0.02127103153304777,
+      "const": -1.6534736791240605,
+      "spread_coef": 0.17298121693810778,
+      "spread_pvalue": 0.01113035192815197,
+      "pseudo_r2": 0.021272333572567415,
       "n": 539,
       "in_sample_auc": 0.6012151876837918,
       "inverted_curve_signal": false
     },
     "3": {
       "const": -1.354934792501449,
-      "spread_coef": -0.02401518561544499,
-      "spread_pvalue": 0.7116049362642625,
-      "pseudo_r2": 0.0004482390836179073,
+      "spread_coef": -0.02401518561544498,
+      "spread_pvalue": 0.7116049362642624,
+      "pseudo_r2": 0.00044823908361812936,
       "n": 536,
       "in_sample_auc": 0.5329591648189209,
       "inverted_curve_signal": true
@@ -22,8 +22,8 @@
     "12": {
       "const": -1.0283212177822851,
       "spread_coef": -0.4414189369179553,
-      "spread_pvalue": 3.588404644357346e-08,
-      "pseudo_r2": 0.1375077417519993,
+      "spread_pvalue": 3.588404644357318e-08,
+      "pseudo_r2": 0.13750774175199942,
       "n": 527,
       "in_sample_auc": 0.8078750848608283,
       "inverted_curve_signal": true
