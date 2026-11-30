@@ -1,13 +1,13 @@
 {
   "estimator": "XGBClassifier",
   "feature_importance": {
-    "F1": 0.6941,
-    "sahm": 0.1368,
-    "spread": 0.0812,
-    "F2": 0.0565,
-    "F3": 0.0313
+    "F1": 0.6874,
+    "sahm": 0.1397,
+    "spread": 0.0815,
+    "F2": 0.0605,
+    "F3": 0.0309
   },
-  "in_sample_auc": 0.8512869135529056,
-  "in_sample_brier": 0.11887670829254321,
+  "in_sample_auc": 0.85730277591302,
+  "in_sample_brier": 0.11901850163843652,
   "note": "In-sample only; OOS skill is reported by backtest.py."
 }
